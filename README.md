@@ -4,9 +4,9 @@
 
 ## What's in this repo
 
-- `01_eda.ipynb`: exploring the data
-- `02_modeling.ipynb`: the models and results
-- slides (pptx and pdf)
+- `eda_notebook1.ipynb`: exploring the data
+- `modeling_notebook2.ipynb`: the models and results
+- slides (pdf)
 - `corporate_rating.csv`: the dataset
 
 Both notebooks run on their own in Google Colab: they load the data from
